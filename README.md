@@ -183,6 +183,10 @@ _Ordered by the number of Github stars._
    
 5. [TwinMind](https://twinmind.com/)
 
+6. [Excellent](https://www.excellent.so/facts/memory)
+   [[results](https://github.com/MemTensor/OmniMemEval/blob/main/docs/user_memory/results.md)]
+   _Local memory engine for AI agents with no generative model or embeddings; searches agent session history over MCP (Rust, proprietary and free). OmniMemEval: 75.88 on BEAM 100K (2nd of 16), 62.87 on BEAM 10M, 83.80 on LongMemEval-S._
+
 ### Archival (Inactive)
 
 1. [Memvid](https://www.memvid.com/)
